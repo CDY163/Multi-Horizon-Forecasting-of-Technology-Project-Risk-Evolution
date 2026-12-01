@@ -1,0 +1,21 @@
+risk_category_id,risk_id,risk_category,risk_domain,risk_name_en,definition_en
+R01,R01,technical_uncertainty,technology,Technical Uncertainty,"Uncertainty remains in the key technical approach, performance boundaries, or implementation path."
+R02,R02,technical_feasibility,technology,Technical Feasibility,Target technical specifications may not be achievable under the defined conditions.
+R03,R03,requirements_change,requirements_design,Requirements Change,"Scope, functional, or performance requirements change and cause rework."
+R04,R04,design_defect,requirements_design,Design Defect,"Defects exist in the architecture, interfaces, or detailed design."
+R05,R05,data_quality,data_quality,Data Quality,"Data completeness, accuracy, consistency, or usability is insufficient."
+R06,R06,system_integration,integration_quality,System Integration,"Compatibility or joint-debugging issues arise when integrating subsystems, software, hardware, or interfaces."
+R07,R07,test_defect,integration_quality,Test Defect,The number or severity of defects found during testing exceeds expectations.
+R08,R08,cybersecurity,security_compliance,Cybersecurity,"The system faces vulnerabilities, attacks, data leakage, or inadequate security controls."
+R09,R09,schedule_delay,schedule_cost,Schedule Delay,Critical tasks or milestones are delayed relative to plan.
+R10,R10,budget_overrun,schedule_cost,Budget Overrun,Actual or forecast expenditure exceeds the approved budget.
+R11,R11,staffing_shortage,people_organization,Staffing Shortage,Critical roles are understaffed or staffing effort cannot meet the plan.
+R12,R12,skill_gap,people_organization,Skill Gap,The team's capability mix does not match the requirements of critical tasks.
+R13,R13,team_coordination,people_organization,Team Coordination,"Cross-team communication, role handoffs, or decision collaboration is inefficient."
+R14,R14,supplier_delay,supply_resources,Supplier Delay,External supplier deliveries fail to meet timing or quality requirements.
+R15,R15,critical_resource_shortage,supply_resources,Critical Equipment or Material Shortage,"Critical equipment, components, materials, or computing resources are unavailable when needed."
+R16,R16,regulatory_compliance,security_compliance,Regulatory Compliance,"Project outputs or processes may fail to meet applicable regulations, standards, or review requirements."
+R17,R17,intellectual_property,security_compliance,Intellectual Property,"Disputes or barriers exist regarding patent ownership, licensing scope, or protection of results."
+R18,R18,stakeholder_coordination,stakeholder_external,Stakeholder Coordination,"Key participants are not aligned on objectives, resources, interfaces, or acceptance criteria."
+R19,R19,external_environment_change,stakeholder_external,External Environment Change,"Changes in policy, markets, supply chains, or the natural environment affect project conditions."
+R20,R20,scaleup_acceptance,delivery_acceptance,Scale-up or Acceptance Risk,"Results fail to meet requirements during scale-up, pilot operation, or final acceptance."

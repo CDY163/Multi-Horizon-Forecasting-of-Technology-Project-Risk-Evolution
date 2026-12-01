@@ -1,0 +1,701 @@
+project_id,project_domain,project_scale,planned_duration_months,planned_budget_million_cny,project_complexity,initial_technology_maturity,project_split
+P0001,Artificial Intelligence and Data Platforms,medium,26,36.15,3,7,test
+P0002,Artificial Intelligence and Data Platforms,medium,28,30.48,3,4,train
+P0003,Artificial Intelligence and Data Platforms,medium,29,40.65,4,5,train
+P0004,Artificial Intelligence and Data Platforms,medium,29,33.5,3,4,test
+P0005,Artificial Intelligence and Data Platforms,medium,26,45.15,3,5,train
+P0006,Artificial Intelligence and Data Platforms,medium,24,35.67,2,6,train
+P0007,Artificial Intelligence and Data Platforms,large,36,106.23,4,4,train
+P0008,Artificial Intelligence and Data Platforms,medium,29,43.8,4,4,validation
+P0009,Artificial Intelligence and Data Platforms,medium,30,42.86,4,4,train
+P0010,Artificial Intelligence and Data Platforms,small,21,9.51,2,6,test
+P0011,Artificial Intelligence and Data Platforms,medium,21,40.17,2,6,validation
+P0012,Artificial Intelligence and Data Platforms,medium,30,45.67,4,3,train
+P0013,Artificial Intelligence and Data Platforms,medium,31,34.03,3,4,train
+P0014,Artificial Intelligence and Data Platforms,medium,26,40.07,3,7,train
+P0015,Artificial Intelligence and Data Platforms,medium,29,47.6,4,6,validation
+P0016,Artificial Intelligence and Data Platforms,medium,30,42.24,3,4,train
+P0017,Artificial Intelligence and Data Platforms,medium,28,36.06,3,7,train
+P0018,Artificial Intelligence and Data Platforms,medium,26,37.91,4,4,train
+P0019,Artificial Intelligence and Data Platforms,small,10,9.15,2,8,train
+P0020,Artificial Intelligence and Data Platforms,medium,26,39.46,4,4,train
+P0021,Artificial Intelligence and Data Platforms,small,11,7.78,2,7,train
+P0022,Artificial Intelligence and Data Platforms,medium,28,40.57,3,5,test
+P0023,Artificial Intelligence and Data Platforms,large,44,127.14,5,2,train
+P0024,Artificial Intelligence and Data Platforms,medium,24,45.48,4,2,train
+P0025,Artificial Intelligence and Data Platforms,medium,27,49.35,4,6,validation
+P0026,Artificial Intelligence and Data Platforms,medium,26,27.75,2,6,train
+P0027,Artificial Intelligence and Data Platforms,medium,31,49.44,4,4,train
+P0028,Artificial Intelligence and Data Platforms,large,45,105.34,5,3,validation
+P0029,Artificial Intelligence and Data Platforms,medium,25,31.88,3,5,train
+P0030,Artificial Intelligence and Data Platforms,medium,28,45.13,4,6,train
+P0031,Intelligent Manufacturing and Robotics,medium,22,44.93,3,6,train
+P0032,Intelligent Manufacturing and Robotics,small,15,12.87,3,5,train
+P0033,Intelligent Manufacturing and Robotics,medium,25,45.22,4,5,train
+P0034,Intelligent Manufacturing and Robotics,medium,28,48.73,3,4,validation
+P0035,Intelligent Manufacturing and Robotics,medium,36,55.06,4,3,train
+P0036,Intelligent Manufacturing and Robotics,medium,29,45.16,3,4,train
+P0037,Intelligent Manufacturing and Robotics,small,21,13.68,3,4,test
+P0038,Intelligent Manufacturing and Robotics,large,34,149.3,4,4,train
+P0039,Intelligent Manufacturing and Robotics,medium,28,38.29,3,4,train
+P0040,Intelligent Manufacturing and Robotics,large,47,147.75,5,3,train
+P0041,Intelligent Manufacturing and Robotics,medium,27,37.74,3,5,train
+P0042,Intelligent Manufacturing and Robotics,small,17,11.56,3,5,train
+P0043,Intelligent Manufacturing and Robotics,small,10,10.73,2,7,train
+P0044,Intelligent Manufacturing and Robotics,medium,28,49.35,3,5,train
+P0045,Intelligent Manufacturing and Robotics,medium,32,40.8,3,6,validation
+P0046,Intelligent Manufacturing and Robotics,small,16,12.66,3,4,test
+P0047,Intelligent Manufacturing and Robotics,large,42,133.58,4,5,train
+P0048,Intelligent Manufacturing and Robotics,large,43,112.95,4,5,validation
+P0049,Intelligent Manufacturing and Robotics,medium,30,40.19,3,2,test
+P0050,Intelligent Manufacturing and Robotics,small,18,10.53,3,4,test
+P0051,Intelligent Manufacturing and Robotics,medium,25,44.15,3,7,train
+P0052,Intelligent Manufacturing and Robotics,large,40,146.76,4,3,train
+P0053,Intelligent Manufacturing and Robotics,small,15,11.44,2,5,train
+P0054,Intelligent Manufacturing and Robotics,medium,40,51.61,4,4,train
+P0055,Intelligent Manufacturing and Robotics,small,19,12.24,2,5,train
+P0056,Intelligent Manufacturing and Robotics,medium,22,42.25,3,5,train
+P0057,Intelligent Manufacturing and Robotics,medium,27,54.21,3,5,train
+P0058,Intelligent Manufacturing and Robotics,large,46,127.67,4,4,validation
+P0059,Intelligent Manufacturing and Robotics,medium,29,36.04,3,4,train
+P0060,Intelligent Manufacturing and Robotics,medium,28,57.21,4,5,validation
+P0061,Biomedicine and Medical Devices,medium,26,56.93,3,5,train
+P0062,Biomedicine and Medical Devices,medium,30,45.49,3,6,train
+P0063,Biomedicine and Medical Devices,medium,25,64.98,4,3,train
+P0064,Biomedicine and Medical Devices,large,41,185.14,4,6,validation
+P0065,Biomedicine and Medical Devices,medium,23,65.54,4,5,test
+P0066,Biomedicine and Medical Devices,medium,30,47.19,4,4,train
+P0067,Biomedicine and Medical Devices,large,44,172.4,5,2,train
+P0068,Biomedicine and Medical Devices,large,45,185.45,5,2,train
+P0069,Biomedicine and Medical Devices,medium,31,45.98,3,4,train
+P0070,Biomedicine and Medical Devices,large,44,172.16,5,3,validation
+P0071,Biomedicine and Medical Devices,medium,26,56.26,3,4,test
+P0072,Biomedicine and Medical Devices,small,19,14.73,2,5,validation
+P0073,Biomedicine and Medical Devices,large,42,169.2,5,4,test
+P0074,Biomedicine and Medical Devices,medium,30,45.89,4,4,test
+P0075,Biomedicine and Medical Devices,medium,27,47.28,4,4,train
+P0076,Biomedicine and Medical Devices,large,44,199.75,5,2,train
+P0077,Biomedicine and Medical Devices,medium,22,54.29,4,4,train
+P0078,Biomedicine and Medical Devices,small,13,12.82,2,6,train
+P0079,Biomedicine and Medical Devices,small,16,11.86,3,7,train
+P0080,Biomedicine and Medical Devices,medium,31,52.83,4,6,train
+P0081,Biomedicine and Medical Devices,medium,26,53.99,4,4,train
+P0082,Biomedicine and Medical Devices,medium,29,40.45,3,5,validation
+P0083,Biomedicine and Medical Devices,medium,37,59.01,4,3,train
+P0084,Biomedicine and Medical Devices,medium,33,61.27,4,3,train
+P0085,Biomedicine and Medical Devices,medium,29,49.08,3,5,test
+P0086,Biomedicine and Medical Devices,medium,27,51.66,3,6,train
+P0087,Biomedicine and Medical Devices,medium,29,57.05,3,3,train
+P0088,Biomedicine and Medical Devices,medium,33,57.88,3,4,train
+P0089,Biomedicine and Medical Devices,medium,22,51.8,4,5,train
+P0090,Biomedicine and Medical Devices,small,16,11.81,3,6,train
+P0091,New Energy and Energy Storage,medium,38,44.76,4,3,train
+P0092,New Energy and Energy Storage,large,37,152.67,5,4,train
+P0093,New Energy and Energy Storage,medium,25,41.96,2,5,train
+P0094,New Energy and Energy Storage,small,24,12.19,3,4,train
+P0095,New Energy and Energy Storage,medium,31,38.94,3,3,validation
+P0096,New Energy and Energy Storage,large,33,149.05,4,5,train
+P0097,New Energy and Energy Storage,large,44,164.56,5,1,train
+P0098,New Energy and Energy Storage,medium,28,57.68,4,3,test
+P0099,New Energy and Energy Storage,medium,27,41.2,3,7,train
+P0100,New Energy and Energy Storage,large,46,158.26,5,3,train
+P0101,New Energy and Energy Storage,medium,33,52.24,4,4,train
+P0102,New Energy and Energy Storage,small,22,15.52,3,5,train
+P0103,New Energy and Energy Storage,small,22,13.93,3,3,train
+P0104,New Energy and Energy Storage,medium,28,46.45,4,5,train
+P0105,New Energy and Energy Storage,medium,35,59.7,4,6,test
+P0106,New Energy and Energy Storage,large,40,126.85,4,4,train
+P0107,New Energy and Energy Storage,small,18,11.13,3,4,train
+P0108,New Energy and Energy Storage,medium,32,47.49,4,3,validation
+P0109,New Energy and Energy Storage,medium,27,40.69,3,6,train
+P0110,New Energy and Energy Storage,large,44,137.9,4,3,train
+P0111,New Energy and Energy Storage,medium,30,48.26,4,4,test
+P0112,New Energy and Energy Storage,medium,33,62.25,4,3,train
+P0113,New Energy and Energy Storage,small,25,12.82,3,3,validation
+P0114,New Energy and Energy Storage,large,39,151.04,4,4,test
+P0115,New Energy and Energy Storage,medium,31,60.97,4,5,train
+P0116,New Energy and Energy Storage,medium,32,52.62,4,4,train
+P0117,New Energy and Energy Storage,medium,25,44.82,3,5,train
+P0118,New Energy and Energy Storage,medium,30,54.16,4,5,validation
+P0119,New Energy and Energy Storage,small,14,11.36,2,4,train
+P0120,New Energy and Energy Storage,medium,29,42.74,3,3,test
+P0121,Aerospace Information and Communications,large,33,167.74,4,4,train
+P0122,Aerospace Information and Communications,medium,23,55.02,3,4,validation
+P0123,Aerospace Information and Communications,large,35,152.82,4,4,train
+P0124,Aerospace Information and Communications,small,18,17.72,3,5,train
+P0125,Aerospace Information and Communications,medium,25,61.17,3,5,train
+P0126,Aerospace Information and Communications,large,40,203.9,5,2,train
+P0127,Aerospace Information and Communications,large,38,179.79,5,3,test
+P0128,Aerospace Information and Communications,large,40,146.34,5,4,train
+P0129,Aerospace Information and Communications,medium,32,56.59,4,4,test
+P0130,Aerospace Information and Communications,large,38,215.01,5,4,train
+P0131,Aerospace Information and Communications,medium,32,60.33,4,3,validation
+P0132,Aerospace Information and Communications,large,39,141.66,4,2,test
+P0133,Aerospace Information and Communications,medium,35,61.36,4,3,train
+P0134,Aerospace Information and Communications,medium,28,61.25,3,3,train
+P0135,Aerospace Information and Communications,medium,25,70.97,4,5,train
+P0136,Aerospace Information and Communications,medium,31,71.21,4,5,train
+P0137,Aerospace Information and Communications,large,38,198.66,4,5,train
+P0138,Aerospace Information and Communications,large,39,134.4,4,3,train
+P0139,Aerospace Information and Communications,medium,29,63.82,4,4,train
+P0140,Aerospace Information and Communications,medium,28,46.77,3,4,test
+P0141,Aerospace Information and Communications,large,37,140.66,4,4,train
+P0142,Aerospace Information and Communications,medium,28,69.08,5,5,validation
+P0143,Aerospace Information and Communications,small,18,13.21,3,6,train
+P0144,Aerospace Information and Communications,medium,31,67.17,4,4,train
+P0145,Aerospace Information and Communications,medium,30,55.56,3,5,train
+P0146,Aerospace Information and Communications,large,33,155.44,4,4,test
+P0147,Aerospace Information and Communications,medium,31,53.3,3,5,validation
+P0148,Aerospace Information and Communications,medium,31,71.58,4,5,train
+P0149,Aerospace Information and Communications,medium,29,52.88,4,6,train
+P0150,Aerospace Information and Communications,medium,23,44.16,3,6,train
+P0151,Artificial Intelligence and Data Platforms,large,48,109.15,5,2,train
+P0152,Artificial Intelligence and Data Platforms,large,44,129.38,5,3,validation
+P0153,Artificial Intelligence and Data Platforms,medium,29,43.92,4,4,train
+P0154,Artificial Intelligence and Data Platforms,medium,29,45.21,4,4,train
+P0155,Artificial Intelligence and Data Platforms,medium,27,35.52,3,5,train
+P0156,Artificial Intelligence and Data Platforms,medium,25,30.05,3,4,train
+P0157,Artificial Intelligence and Data Platforms,medium,29,30.14,3,3,train
+P0158,Artificial Intelligence and Data Platforms,medium,25,37.12,3,6,validation
+P0159,Artificial Intelligence and Data Platforms,medium,28,36.04,3,7,train
+P0160,Artificial Intelligence and Data Platforms,medium,27,41.81,3,5,train
+P0161,Artificial Intelligence and Data Platforms,medium,31,51.57,3,3,train
+P0162,Artificial Intelligence and Data Platforms,medium,26,38.83,3,4,train
+P0163,Artificial Intelligence and Data Platforms,small,23,11.34,2,6,train
+P0164,Artificial Intelligence and Data Platforms,medium,27,34.25,3,5,train
+P0165,Artificial Intelligence and Data Platforms,large,48,112.52,5,2,train
+P0166,Artificial Intelligence and Data Platforms,large,43,100.79,5,4,train
+P0167,Artificial Intelligence and Data Platforms,medium,31,35.27,4,3,train
+P0168,Artificial Intelligence and Data Platforms,medium,22,32.61,2,6,train
+P0169,Artificial Intelligence and Data Platforms,medium,28,39.99,3,4,validation
+P0170,Artificial Intelligence and Data Platforms,large,48,97.74,5,3,train
+P0171,Artificial Intelligence and Data Platforms,medium,30,42.15,5,3,test
+P0172,Artificial Intelligence and Data Platforms,large,43,97.59,5,3,validation
+P0173,Artificial Intelligence and Data Platforms,medium,30,59.49,4,5,train
+P0174,Artificial Intelligence and Data Platforms,medium,24,42.70,2,7,train
+P0175,Artificial Intelligence and Data Platforms,medium,33,48.49,4,4,train
+P0176,Artificial Intelligence and Data Platforms,medium,23,39.48,3,6,train
+P0177,Artificial Intelligence and Data Platforms,medium,33,45.76,4,4,test
+P0178,Artificial Intelligence and Data Platforms,medium,29,42.74,4,5,train
+P0179,Artificial Intelligence and Data Platforms,medium,28,35.98,3,3,train
+P0180,Artificial Intelligence and Data Platforms,medium,26,40.90,4,5,train
+P0181,Artificial Intelligence and Data Platforms,medium,25,56.99,5,2,train
+P0182,Artificial Intelligence and Data Platforms,medium,23,35.88,2,6,validation
+P0183,Artificial Intelligence and Data Platforms,medium,31,42.65,3,4,train
+P0184,Artificial Intelligence and Data Platforms,medium,17,29.18,2,6,train
+P0185,Artificial Intelligence and Data Platforms,medium,27,26.59,2,6,train
+P0186,Artificial Intelligence and Data Platforms,medium,24,33.96,4,4,train
+P0187,Artificial Intelligence and Data Platforms,medium,30,44.50,3,4,train
+P0188,Artificial Intelligence and Data Platforms,medium,29,36.55,2,6,train
+P0189,Artificial Intelligence and Data Platforms,medium,26,31.60,3,3,train
+P0190,Artificial Intelligence and Data Platforms,medium,20,35.30,1,7,train
+P0191,Artificial Intelligence and Data Platforms,medium,25,41.44,3,5,test
+P0192,Artificial Intelligence and Data Platforms,medium,28,60.86,5,6,train
+P0193,Artificial Intelligence and Data Platforms,medium,31,59.13,4,4,test
+P0194,Artificial Intelligence and Data Platforms,medium,26,46.48,2,5,train
+P0195,Artificial Intelligence and Data Platforms,medium,32,33.80,4,5,train
+P0196,Artificial Intelligence and Data Platforms,medium,27,42.42,5,4,test
+P0197,Artificial Intelligence and Data Platforms,medium,21,30.72,2,6,test
+P0198,Artificial Intelligence and Data Platforms,medium,23,26.90,2,7,train
+P0199,Artificial Intelligence and Data Platforms,medium,32,35.13,3,4,train
+P0200,Artificial Intelligence and Data Platforms,medium,27,40.03,4,4,validation
+P0201,Artificial Intelligence and Data Platforms,medium,29,41.33,4,4,train
+P0202,Artificial Intelligence and Data Platforms,small,10,10.35,2,7,train
+P0203,Artificial Intelligence and Data Platforms,medium,27,37.84,3,6,train
+P0204,Artificial Intelligence and Data Platforms,medium,33,37.09,3,4,train
+P0205,Artificial Intelligence and Data Platforms,medium,26,53.96,4,6,validation
+P0206,Artificial Intelligence and Data Platforms,medium,23,31.12,4,3,train
+P0207,Artificial Intelligence and Data Platforms,large,43,119.25,5,3,validation
+P0208,Artificial Intelligence and Data Platforms,medium,28,29.55,3,4,validation
+P0209,Artificial Intelligence and Data Platforms,large,35,96.89,5,5,validation
+P0210,Artificial Intelligence and Data Platforms,medium,28,45.65,2,7,train
+P0211,Artificial Intelligence and Data Platforms,medium,23,32.57,2,5,train
+P0212,Artificial Intelligence and Data Platforms,large,42,96.46,5,3,train
+P0213,Artificial Intelligence and Data Platforms,medium,26,40.02,4,6,validation
+P0214,Artificial Intelligence and Data Platforms,medium,24,36.91,2,5,train
+P0215,Artificial Intelligence and Data Platforms,small,24,9.55,2,6,validation
+P0216,Artificial Intelligence and Data Platforms,small,10,8.56,3,9,train
+P0217,Artificial Intelligence and Data Platforms,medium,28,55.09,4,6,train
+P0218,Artificial Intelligence and Data Platforms,medium,28,51.65,5,6,train
+P0219,Artificial Intelligence and Data Platforms,medium,27,31.05,4,3,validation
+P0220,Artificial Intelligence and Data Platforms,small,13,9.32,2,8,test
+P0221,Artificial Intelligence and Data Platforms,medium,31,47.88,4,4,test
+P0222,Artificial Intelligence and Data Platforms,medium,21,42.08,2,6,train
+P0223,Artificial Intelligence and Data Platforms,medium,31,35.96,3,4,train
+P0224,Artificial Intelligence and Data Platforms,small,11,8.64,1,7,train
+P0225,Artificial Intelligence and Data Platforms,medium,32,49.42,5,7,test
+P0226,Artificial Intelligence and Data Platforms,large,44,135.79,5,3,train
+P0227,Artificial Intelligence and Data Platforms,medium,25,44.82,5,2,validation
+P0228,Artificial Intelligence and Data Platforms,medium,24,37.29,2,8,train
+P0229,Artificial Intelligence and Data Platforms,medium,28,44.54,4,6,train
+P0230,Artificial Intelligence and Data Platforms,medium,32,45.13,4,5,train
+P0231,Artificial Intelligence and Data Platforms,small,11,8.39,1,7,train
+P0232,Artificial Intelligence and Data Platforms,medium,34,36.09,2,4,train
+P0233,Artificial Intelligence and Data Platforms,medium,29,30.56,4,4,train
+P0234,Artificial Intelligence and Data Platforms,small,11,9.16,1,8,train
+P0235,Artificial Intelligence and Data Platforms,medium,30,46.82,5,3,test
+P0236,Artificial Intelligence and Data Platforms,medium,25,42.99,4,2,test
+P0237,Artificial Intelligence and Data Platforms,large,35,109.17,4,4,validation
+P0238,Artificial Intelligence and Data Platforms,medium,29,45.92,3,6,test
+P0239,Artificial Intelligence and Data Platforms,medium,24,33.87,2,5,test
+P0240,Artificial Intelligence and Data Platforms,medium,29,28.03,2,6,train
+P0241,Artificial Intelligence and Data Platforms,medium,33,40.22,3,4,train
+P0242,Artificial Intelligence and Data Platforms,medium,32,60.16,4,3,train
+P0243,Artificial Intelligence and Data Platforms,small,20,9.79,2,7,train
+P0244,Artificial Intelligence and Data Platforms,medium,28,44.78,3,4,train
+P0245,Artificial Intelligence and Data Platforms,medium,23,32.15,1,6,test
+P0246,Artificial Intelligence and Data Platforms,medium,25,44.26,4,5,train
+P0247,Artificial Intelligence and Data Platforms,medium,26,43.16,3,7,train
+P0248,Artificial Intelligence and Data Platforms,medium,23,42.42,3,2,test
+P0249,Artificial Intelligence and Data Platforms,medium,29,49.15,5,6,train
+P0250,Artificial Intelligence and Data Platforms,medium,29,42.81,4,2,test
+P0251,Artificial Intelligence and Data Platforms,medium,22,39.60,3,6,train
+P0252,Artificial Intelligence and Data Platforms,medium,26,25.66,2,5,train
+P0253,Artificial Intelligence and Data Platforms,small,11,8.30,3,9,train
+P0254,Artificial Intelligence and Data Platforms,medium,35,50.84,5,4,test
+P0255,Artificial Intelligence and Data Platforms,medium,32,42.21,3,5,train
+P0256,Artificial Intelligence and Data Platforms,medium,26,39.22,3,8,train
+P0257,Artificial Intelligence and Data Platforms,medium,26,48.04,4,3,validation
+P0258,Artificial Intelligence and Data Platforms,medium,26,39.70,3,4,train
+P0259,Artificial Intelligence and Data Platforms,medium,23,41.20,3,5,train
+P0260,Artificial Intelligence and Data Platforms,small,13,10.23,2,7,train
+P0261,Intelligent Manufacturing and Robotics,small,17,12.35,3,4,train
+P0262,Intelligent Manufacturing and Robotics,medium,28,33.45,3,5,validation
+P0263,Intelligent Manufacturing and Robotics,large,42,144.39,3,3,train
+P0264,Intelligent Manufacturing and Robotics,large,43,132.01,4,5,train
+P0265,Intelligent Manufacturing and Robotics,large,46,146.22,5,3,validation
+P0266,Intelligent Manufacturing and Robotics,medium,31,45.24,3,2,train
+P0267,Intelligent Manufacturing and Robotics,medium,23,40.85,3,4,validation
+P0268,Intelligent Manufacturing and Robotics,medium,24,40.40,4,5,test
+P0269,Intelligent Manufacturing and Robotics,medium,30,33.95,2,4,train
+P0270,Intelligent Manufacturing and Robotics,medium,26,29.56,3,5,test
+P0271,Intelligent Manufacturing and Robotics,small,15,10.88,3,4,train
+P0272,Intelligent Manufacturing and Robotics,small,17,10.20,4,4,train
+P0273,Intelligent Manufacturing and Robotics,medium,30,60.24,4,5,validation
+P0274,Intelligent Manufacturing and Robotics,medium,38,49.18,4,4,train
+P0275,Intelligent Manufacturing and Robotics,small,17,9.44,3,5,train
+P0276,Intelligent Manufacturing and Robotics,medium,23,39.13,2,6,train
+P0277,Intelligent Manufacturing and Robotics,medium,27,31.91,3,6,train
+P0278,Intelligent Manufacturing and Robotics,large,38,119.76,4,3,train
+P0279,Intelligent Manufacturing and Robotics,small,10,9.32,2,7,validation
+P0280,Intelligent Manufacturing and Robotics,medium,29,36.04,4,5,train
+P0281,Intelligent Manufacturing and Robotics,medium,30,34.32,4,4,test
+P0282,Intelligent Manufacturing and Robotics,medium,25,38.50,4,8,test
+P0283,Intelligent Manufacturing and Robotics,medium,37,51.72,4,3,train
+P0284,Intelligent Manufacturing and Robotics,small,14,13.35,2,5,test
+P0285,Intelligent Manufacturing and Robotics,medium,25,35.82,3,4,train
+P0286,Intelligent Manufacturing and Robotics,medium,24,51.26,3,5,train
+P0287,Intelligent Manufacturing and Robotics,medium,28,33.90,2,5,train
+P0288,Intelligent Manufacturing and Robotics,medium,28,33.33,2,4,validation
+P0289,Intelligent Manufacturing and Robotics,medium,30,39.71,4,5,train
+P0290,Intelligent Manufacturing and Robotics,medium,23,36.12,4,6,validation
+P0291,Intelligent Manufacturing and Robotics,large,31,135.41,4,5,train
+P0292,Intelligent Manufacturing and Robotics,small,17,9.82,3,3,train
+P0293,Intelligent Manufacturing and Robotics,medium,21,39.71,3,4,train
+P0294,Intelligent Manufacturing and Robotics,medium,23,53.65,4,5,train
+P0295,Intelligent Manufacturing and Robotics,large,42,135.50,5,6,train
+P0296,Intelligent Manufacturing and Robotics,small,18,11.83,2,4,train
+P0297,Intelligent Manufacturing and Robotics,large,44,116.25,4,5,test
+P0298,Intelligent Manufacturing and Robotics,medium,25,40.62,3,3,train
+P0299,Intelligent Manufacturing and Robotics,medium,24,45.36,3,6,validation
+P0300,Intelligent Manufacturing and Robotics,small,19,10.79,4,4,train
+P0301,Intelligent Manufacturing and Robotics,small,16,13.09,2,5,test
+P0302,Intelligent Manufacturing and Robotics,medium,23,44.81,2,6,validation
+P0303,Intelligent Manufacturing and Robotics,medium,29,51.45,3,6,train
+P0304,Intelligent Manufacturing and Robotics,medium,39,62.06,5,3,train
+P0305,Intelligent Manufacturing and Robotics,small,15,10.98,3,5,validation
+P0306,Intelligent Manufacturing and Robotics,large,46,144.74,4,3,train
+P0307,Intelligent Manufacturing and Robotics,large,43,128.53,4,6,train
+P0308,Intelligent Manufacturing and Robotics,small,20,11.85,1,4,train
+P0309,Intelligent Manufacturing and Robotics,medium,24,44.79,3,7,validation
+P0310,Intelligent Manufacturing and Robotics,small,20,13.09,3,5,train
+P0311,Intelligent Manufacturing and Robotics,large,44,112.79,4,4,validation
+P0312,Intelligent Manufacturing and Robotics,medium,32,57.17,5,6,train
+P0313,Intelligent Manufacturing and Robotics,large,39,140.06,4,5,train
+P0314,Intelligent Manufacturing and Robotics,small,11,9.43,2,8,train
+P0315,Intelligent Manufacturing and Robotics,large,43,122.13,5,5,train
+P0316,Intelligent Manufacturing and Robotics,medium,29,53.13,3,5,test
+P0317,Intelligent Manufacturing and Robotics,medium,33,61.32,4,6,validation
+P0318,Intelligent Manufacturing and Robotics,large,42,144.40,4,6,test
+P0319,Intelligent Manufacturing and Robotics,medium,28,48.44,2,5,train
+P0320,Intelligent Manufacturing and Robotics,medium,38,49.35,5,3,train
+P0321,Intelligent Manufacturing and Robotics,medium,27,45.75,3,4,train
+P0322,Intelligent Manufacturing and Robotics,medium,30,52.52,4,5,validation
+P0323,Intelligent Manufacturing and Robotics,small,13,12.80,2,8,train
+P0324,Intelligent Manufacturing and Robotics,large,43,106.72,4,3,train
+P0325,Intelligent Manufacturing and Robotics,medium,20,34.49,3,4,train
+P0326,Intelligent Manufacturing and Robotics,medium,38,53.82,3,3,train
+P0327,Intelligent Manufacturing and Robotics,large,39,122.12,5,5,train
+P0328,Intelligent Manufacturing and Robotics,medium,36,40.57,5,3,train
+P0329,Intelligent Manufacturing and Robotics,small,10,9.36,2,7,train
+P0330,Intelligent Manufacturing and Robotics,small,18,11.45,2,5,train
+P0331,Intelligent Manufacturing and Robotics,medium,27,38.96,3,3,train
+P0332,Intelligent Manufacturing and Robotics,small,12,11.63,3,5,train
+P0333,Intelligent Manufacturing and Robotics,medium,28,38.09,3,2,train
+P0334,Intelligent Manufacturing and Robotics,medium,26,52.64,3,6,train
+P0335,Intelligent Manufacturing and Robotics,large,48,134.03,4,4,test
+P0336,Intelligent Manufacturing and Robotics,small,17,11.01,2,4,train
+P0337,Intelligent Manufacturing and Robotics,medium,30,38.45,3,5,test
+P0338,Intelligent Manufacturing and Robotics,medium,24,52.99,2,5,train
+P0339,Intelligent Manufacturing and Robotics,large,41,137.08,4,4,test
+P0340,Intelligent Manufacturing and Robotics,small,18,15.04,4,5,validation
+P0341,Intelligent Manufacturing and Robotics,large,42,127.16,5,4,train
+P0342,Intelligent Manufacturing and Robotics,medium,28,37.27,4,1,train
+P0343,Intelligent Manufacturing and Robotics,medium,24,47.89,3,5,train
+P0344,Intelligent Manufacturing and Robotics,medium,23,44.45,2,5,test
+P0345,Intelligent Manufacturing and Robotics,large,46,124.93,5,5,train
+P0346,Intelligent Manufacturing and Robotics,medium,37,63.04,4,3,train
+P0347,Intelligent Manufacturing and Robotics,small,15,10.34,2,5,validation
+P0348,Intelligent Manufacturing and Robotics,large,36,119.06,3,4,train
+P0349,Intelligent Manufacturing and Robotics,medium,30,38.28,3,4,train
+P0350,Intelligent Manufacturing and Robotics,large,34,152.32,4,4,train
+P0351,Intelligent Manufacturing and Robotics,medium,30,57.94,3,4,train
+P0352,Intelligent Manufacturing and Robotics,small,16,11.57,3,4,train
+P0353,Intelligent Manufacturing and Robotics,medium,26,56.07,4,7,train
+P0354,Intelligent Manufacturing and Robotics,small,21,14.81,3,5,train
+P0355,Intelligent Manufacturing and Robotics,small,19,13.99,2,5,train
+P0356,Intelligent Manufacturing and Robotics,medium,27,34.36,3,3,train
+P0357,Intelligent Manufacturing and Robotics,medium,29,32.94,3,5,train
+P0358,Intelligent Manufacturing and Robotics,large,48,162.85,4,3,test
+P0359,Intelligent Manufacturing and Robotics,medium,40,63.13,4,4,train
+P0360,Intelligent Manufacturing and Robotics,small,19,10.95,4,4,train
+P0361,Intelligent Manufacturing and Robotics,small,15,11.52,3,6,test
+P0362,Intelligent Manufacturing and Robotics,medium,29,36.44,3,4,train
+P0363,Intelligent Manufacturing and Robotics,small,14,13.23,3,5,train
+P0364,Intelligent Manufacturing and Robotics,medium,34,39.24,3,6,train
+P0365,Intelligent Manufacturing and Robotics,small,18,11.04,3,5,test
+P0366,Intelligent Manufacturing and Robotics,medium,32,55.38,4,5,test
+P0367,Intelligent Manufacturing and Robotics,medium,27,49.77,4,5,train
+P0368,Intelligent Manufacturing and Robotics,medium,25,45.83,4,7,train
+P0369,Intelligent Manufacturing and Robotics,small,16,11.14,3,5,train
+P0370,Intelligent Manufacturing and Robotics,medium,35,51.89,4,4,train
+P0371,Biomedicine and Medical Devices,small,16,9.74,2,5,train
+P0372,Biomedicine and Medical Devices,large,44,156.19,5,4,validation
+P0373,Biomedicine and Medical Devices,medium,23,63.80,5,4,train
+P0374,Biomedicine and Medical Devices,medium,27,57.65,4,4,train
+P0375,Biomedicine and Medical Devices,large,43,178.45,5,2,train
+P0376,Biomedicine and Medical Devices,small,13,12.05,2,6,train
+P0377,Biomedicine and Medical Devices,medium,22,54.57,5,5,train
+P0378,Biomedicine and Medical Devices,medium,24,53.12,3,4,test
+P0379,Biomedicine and Medical Devices,medium,28,50.96,5,3,train
+P0380,Biomedicine and Medical Devices,medium,32,45.13,2,4,train
+P0381,Biomedicine and Medical Devices,large,45,180.81,4,6,test
+P0382,Biomedicine and Medical Devices,small,12,10.69,4,6,validation
+P0383,Biomedicine and Medical Devices,medium,27,44.75,3,5,train
+P0384,Biomedicine and Medical Devices,medium,25,70.19,4,4,train
+P0385,Biomedicine and Medical Devices,medium,22,45.99,3,4,validation
+P0386,Biomedicine and Medical Devices,medium,28,59.38,3,5,train
+P0387,Biomedicine and Medical Devices,medium,21,44.98,3,4,validation
+P0388,Biomedicine and Medical Devices,large,41,164.05,5,4,train
+P0389,Biomedicine and Medical Devices,large,39,189.07,3,6,train
+P0390,Biomedicine and Medical Devices,small,18,11.30,4,7,train
+P0391,Biomedicine and Medical Devices,medium,27,67.33,5,3,train
+P0392,Biomedicine and Medical Devices,medium,28,57.43,3,4,train
+P0393,Biomedicine and Medical Devices,medium,25,65.60,5,4,train
+P0394,Biomedicine and Medical Devices,small,16,12.92,3,7,train
+P0395,Biomedicine and Medical Devices,large,44,172.15,5,4,train
+P0396,Biomedicine and Medical Devices,large,41,175.87,5,3,validation
+P0397,Biomedicine and Medical Devices,medium,26,60.58,3,5,test
+P0398,Biomedicine and Medical Devices,medium,28,57.32,3,4,train
+P0399,Biomedicine and Medical Devices,large,43,167.13,5,4,train
+P0400,Biomedicine and Medical Devices,medium,34,61.16,3,4,train
+P0401,Biomedicine and Medical Devices,medium,24,65.97,5,5,train
+P0402,Biomedicine and Medical Devices,medium,33,48.54,4,4,validation
+P0403,Biomedicine and Medical Devices,large,44,194.82,5,3,train
+P0404,Biomedicine and Medical Devices,medium,21,49.15,4,4,train
+P0405,Biomedicine and Medical Devices,medium,38,65.24,3,3,train
+P0406,Biomedicine and Medical Devices,medium,31,51.45,4,7,train
+P0407,Biomedicine and Medical Devices,medium,29,38.86,3,6,test
+P0408,Biomedicine and Medical Devices,medium,31,56.51,5,6,train
+P0409,Biomedicine and Medical Devices,small,10,11.75,2,6,train
+P0410,Biomedicine and Medical Devices,medium,25,43.00,3,6,validation
+P0411,Biomedicine and Medical Devices,medium,23,55.36,3,4,train
+P0412,Biomedicine and Medical Devices,medium,25,62.96,3,6,validation
+P0413,Biomedicine and Medical Devices,large,47,188.56,5,3,train
+P0414,Biomedicine and Medical Devices,medium,26,50.62,4,4,train
+P0415,Biomedicine and Medical Devices,medium,28,62.97,5,5,test
+P0416,Biomedicine and Medical Devices,small,19,13.81,4,7,test
+P0417,Biomedicine and Medical Devices,small,16,16.66,2,5,validation
+P0418,Biomedicine and Medical Devices,small,10,15.20,2,6,train
+P0419,Biomedicine and Medical Devices,medium,27,64.19,3,5,train
+P0420,Biomedicine and Medical Devices,small,18,11.91,3,7,train
+P0421,Biomedicine and Medical Devices,medium,27,48.27,2,6,test
+P0422,Biomedicine and Medical Devices,medium,27,57.28,4,5,train
+P0423,Biomedicine and Medical Devices,medium,34,53.56,4,4,train
+P0424,Biomedicine and Medical Devices,large,40,189.01,3,6,train
+P0425,Biomedicine and Medical Devices,large,39,181.63,3,6,train
+P0426,Biomedicine and Medical Devices,large,44,171.35,5,2,train
+P0427,Biomedicine and Medical Devices,medium,38,65.69,4,4,train
+P0428,Biomedicine and Medical Devices,medium,29,58.69,4,4,test
+P0429,Biomedicine and Medical Devices,medium,28,50.73,4,4,train
+P0430,Biomedicine and Medical Devices,medium,26,58.31,4,5,test
+P0431,Biomedicine and Medical Devices,large,42,178.53,4,4,train
+P0432,Biomedicine and Medical Devices,medium,26,52.18,3,6,train
+P0433,Biomedicine and Medical Devices,medium,24,58.27,3,3,validation
+P0434,Biomedicine and Medical Devices,large,40,188.20,4,6,train
+P0435,Biomedicine and Medical Devices,medium,28,48.59,2,5,test
+P0436,Biomedicine and Medical Devices,medium,22,65.88,5,5,train
+P0437,Biomedicine and Medical Devices,medium,34,50.91,4,6,train
+P0438,Biomedicine and Medical Devices,medium,31,57.95,3,7,train
+P0439,Biomedicine and Medical Devices,medium,25,60.03,4,5,train
+P0440,Biomedicine and Medical Devices,medium,22,48.41,4,5,train
+P0441,Biomedicine and Medical Devices,medium,24,70.46,3,4,train
+P0442,Biomedicine and Medical Devices,medium,30,39.62,3,3,train
+P0443,Biomedicine and Medical Devices,medium,26,60.55,4,3,train
+P0444,Biomedicine and Medical Devices,small,13,10.54,4,7,train
+P0445,Biomedicine and Medical Devices,small,16,11.59,3,8,test
+P0446,Biomedicine and Medical Devices,medium,30,41.74,3,5,test
+P0447,Biomedicine and Medical Devices,medium,30,39.51,4,5,validation
+P0448,Biomedicine and Medical Devices,medium,23,65.35,4,5,train
+P0449,Biomedicine and Medical Devices,medium,26,50.90,4,4,train
+P0450,Biomedicine and Medical Devices,medium,29,52.65,5,6,train
+P0451,Biomedicine and Medical Devices,medium,24,66.06,3,6,train
+P0452,Biomedicine and Medical Devices,medium,27,41.48,3,6,train
+P0453,Biomedicine and Medical Devices,medium,24,49.11,3,6,train
+P0454,Biomedicine and Medical Devices,medium,30,46.91,2,7,test
+P0455,Biomedicine and Medical Devices,large,40,157.64,5,5,test
+P0456,Biomedicine and Medical Devices,medium,26,57.11,2,4,train
+P0457,Biomedicine and Medical Devices,medium,29,43.18,5,4,test
+P0458,Biomedicine and Medical Devices,small,16,11.97,3,7,train
+P0459,Biomedicine and Medical Devices,medium,29,54.98,4,4,train
+P0460,Biomedicine and Medical Devices,medium,30,53.17,4,3,train
+P0461,Biomedicine and Medical Devices,large,44,179.85,4,5,validation
+P0462,Biomedicine and Medical Devices,medium,27,48.28,3,5,train
+P0463,Biomedicine and Medical Devices,medium,29,53.47,4,7,train
+P0464,Biomedicine and Medical Devices,medium,39,71.50,5,3,validation
+P0465,Biomedicine and Medical Devices,medium,27,46.33,3,4,train
+P0466,Biomedicine and Medical Devices,medium,31,54.58,4,3,train
+P0467,Biomedicine and Medical Devices,large,45,203.54,5,2,train
+P0468,Biomedicine and Medical Devices,medium,28,42.18,3,3,validation
+P0469,Biomedicine and Medical Devices,large,46,194.52,5,2,validation
+P0470,Biomedicine and Medical Devices,medium,32,48.80,4,4,train
+P0471,Biomedicine and Medical Devices,medium,26,69.64,4,2,train
+P0472,Biomedicine and Medical Devices,large,43,160.67,5,2,test
+P0473,Biomedicine and Medical Devices,medium,30,46.37,4,6,train
+P0474,Biomedicine and Medical Devices,small,23,19.75,3,5,train
+P0475,Biomedicine and Medical Devices,medium,34,60.46,5,3,validation
+P0476,Biomedicine and Medical Devices,medium,21,51.22,4,5,train
+P0477,Biomedicine and Medical Devices,medium,25,66.30,3,5,train
+P0478,Biomedicine and Medical Devices,small,17,11.60,4,8,validation
+P0479,Biomedicine and Medical Devices,large,43,180.09,4,3,train
+P0480,Biomedicine and Medical Devices,large,47,216.97,4,2,train
+P0481,New Energy and Energy Storage,small,23,11.75,2,3,test
+P0482,New Energy and Energy Storage,large,39,116.97,3,4,train
+P0483,New Energy and Energy Storage,medium,31,34.81,4,4,test
+P0484,New Energy and Energy Storage,medium,29,44.04,3,5,train
+P0485,New Energy and Energy Storage,medium,34,46.48,3,2,train
+P0486,New Energy and Energy Storage,large,32,141.42,4,5,train
+P0487,New Energy and Energy Storage,medium,30,54.64,5,3,test
+P0488,New Energy and Energy Storage,small,21,11.90,3,4,validation
+P0489,New Energy and Energy Storage,large,46,179.88,5,1,train
+P0490,New Energy and Energy Storage,large,36,140.58,4,4,train
+P0491,New Energy and Energy Storage,medium,32,55.79,3,4,train
+P0492,New Energy and Energy Storage,small,22,10.89,1,3,validation
+P0493,New Energy and Energy Storage,large,38,101.68,4,5,train
+P0494,New Energy and Energy Storage,medium,33,55.87,4,3,train
+P0495,New Energy and Energy Storage,large,38,151.43,5,3,train
+P0496,New Energy and Energy Storage,medium,41,36.74,3,3,train
+P0497,New Energy and Energy Storage,medium,30,52.55,3,3,train
+P0498,New Energy and Energy Storage,medium,26,38.31,2,6,train
+P0499,New Energy and Energy Storage,medium,32,43.39,4,5,train
+P0500,New Energy and Energy Storage,medium,27,43.78,1,6,validation
+P0501,New Energy and Energy Storage,medium,33,39.07,2,4,train
+P0502,New Energy and Energy Storage,large,45,132.79,4,4,train
+P0503,New Energy and Energy Storage,large,48,165.92,5,3,validation
+P0504,New Energy and Energy Storage,medium,34,52.01,4,4,train
+P0505,New Energy and Energy Storage,medium,27,33.13,2,8,train
+P0506,New Energy and Energy Storage,small,26,17.39,4,5,train
+P0507,New Energy and Energy Storage,small,12,9.96,2,4,train
+P0508,New Energy and Energy Storage,medium,26,46.92,3,5,train
+P0509,New Energy and Energy Storage,large,42,171.30,5,4,train
+P0510,New Energy and Energy Storage,medium,33,56.58,4,3,train
+P0511,New Energy and Energy Storage,medium,33,53.49,3,5,train
+P0512,New Energy and Energy Storage,medium,31,61.92,3,5,validation
+P0513,New Energy and Energy Storage,medium,31,41.57,4,3,test
+P0514,New Energy and Energy Storage,large,45,162.33,5,1,train
+P0515,New Energy and Energy Storage,medium,25,41.17,3,4,train
+P0516,New Energy and Energy Storage,medium,28,43.55,4,6,train
+P0517,New Energy and Energy Storage,medium,34,57.67,4,6,train
+P0518,New Energy and Energy Storage,medium,31,64.26,4,5,validation
+P0519,New Energy and Energy Storage,medium,41,69.59,4,5,train
+P0520,New Energy and Energy Storage,medium,26,35.78,4,3,train
+P0521,New Energy and Energy Storage,medium,26,47.86,3,6,train
+P0522,New Energy and Energy Storage,medium,30,42.11,4,6,train
+P0523,New Energy and Energy Storage,medium,33,50.16,5,4,test
+P0524,New Energy and Energy Storage,small,24,10.84,2,5,train
+P0525,New Energy and Energy Storage,small,23,11.70,4,3,train
+P0526,New Energy and Energy Storage,medium,25,38.57,3,6,train
+P0527,New Energy and Energy Storage,medium,27,42.54,2,5,test
+P0528,New Energy and Energy Storage,medium,29,57.64,3,2,train
+P0529,New Energy and Energy Storage,medium,27,49.61,4,6,train
+P0530,New Energy and Energy Storage,small,18,11.55,2,3,test
+P0531,New Energy and Energy Storage,medium,35,50.86,5,3,train
+P0532,New Energy and Energy Storage,medium,24,35.95,2,5,train
+P0533,New Energy and Energy Storage,medium,27,56.43,4,3,train
+P0534,New Energy and Energy Storage,medium,26,42.62,3,8,train
+P0535,New Energy and Energy Storage,large,42,128.87,4,3,test
+P0536,New Energy and Energy Storage,medium,24,46.73,2,6,train
+P0537,New Energy and Energy Storage,small,22,15.85,3,6,validation
+P0538,New Energy and Energy Storage,medium,27,30.47,2,7,validation
+P0539,New Energy and Energy Storage,small,24,11.33,3,3,train
+P0540,New Energy and Energy Storage,large,39,135.09,4,4,train
+P0541,New Energy and Energy Storage,medium,35,58.33,4,4,train
+P0542,New Energy and Energy Storage,large,48,146.13,5,4,train
+P0543,New Energy and Energy Storage,medium,26,37.53,3,4,train
+P0544,New Energy and Energy Storage,medium,40,59.52,5,5,validation
+P0545,New Energy and Energy Storage,small,21,12.50,4,3,train
+P0546,New Energy and Energy Storage,large,50,163.79,5,2,train
+P0547,New Energy and Energy Storage,large,37,172.54,5,4,train
+P0548,New Energy and Energy Storage,medium,31,47.32,3,6,train
+P0549,New Energy and Energy Storage,medium,35,57.12,4,5,validation
+P0550,New Energy and Energy Storage,medium,35,61.61,4,3,train
+P0551,New Energy and Energy Storage,large,44,156.00,5,1,validation
+P0552,New Energy and Energy Storage,small,24,11.05,2,3,train
+P0553,New Energy and Energy Storage,small,18,10.94,3,5,train
+P0554,New Energy and Energy Storage,small,23,12.89,4,2,train
+P0555,New Energy and Energy Storage,medium,35,57.20,5,3,train
+P0556,New Energy and Energy Storage,medium,34,37.12,2,3,train
+P0557,New Energy and Energy Storage,small,23,14.93,4,5,train
+P0558,New Energy and Energy Storage,large,42,132.58,4,4,train
+P0559,New Energy and Energy Storage,small,26,14.93,4,5,validation
+P0560,New Energy and Energy Storage,medium,28,47.98,2,6,test
+P0561,New Energy and Energy Storage,medium,29,45.32,3,5,train
+P0562,New Energy and Energy Storage,large,36,144.96,3,4,train
+P0563,New Energy and Energy Storage,medium,23,46.80,1,5,train
+P0564,New Energy and Energy Storage,small,24,16.98,3,5,validation
+P0565,New Energy and Energy Storage,small,28,14.01,3,2,test
+P0566,New Energy and Energy Storage,small,14,11.52,2,4,validation
+P0567,New Energy and Energy Storage,medium,34,48.26,3,6,train
+P0568,New Energy and Energy Storage,small,28,11.99,3,3,test
+P0569,New Energy and Energy Storage,large,34,154.11,4,4,train
+P0570,New Energy and Energy Storage,large,37,150.49,5,4,train
+P0571,New Energy and Energy Storage,medium,31,51.75,4,3,test
+P0572,New Energy and Energy Storage,small,24,11.33,3,3,test
+P0573,New Energy and Energy Storage,large,45,194.17,5,1,train
+P0574,New Energy and Energy Storage,medium,37,38.61,4,2,validation
+P0575,New Energy and Energy Storage,large,45,143.50,5,4,train
+P0576,New Energy and Energy Storage,medium,29,59.89,4,4,train
+P0577,New Energy and Energy Storage,medium,33,57.33,3,5,train
+P0578,New Energy and Energy Storage,medium,29,43.37,3,5,validation
+P0579,New Energy and Energy Storage,medium,34,65.79,3,6,train
+P0580,New Energy and Energy Storage,large,44,152.93,5,1,train
+P0581,New Energy and Energy Storage,medium,29,51.71,4,5,train
+P0582,New Energy and Energy Storage,medium,27,35.85,2,7,validation
+P0583,New Energy and Energy Storage,large,38,128.75,4,4,train
+P0584,New Energy and Energy Storage,large,32,139.62,4,4,test
+P0585,New Energy and Energy Storage,medium,27,37.88,3,6,train
+P0586,New Energy and Energy Storage,medium,30,53.59,4,4,train
+P0587,New Energy and Energy Storage,medium,33,73.18,4,6,train
+P0588,New Energy and Energy Storage,small,21,13.47,3,5,test
+P0589,New Energy and Energy Storage,medium,27,54.71,5,4,test
+P0590,New Energy and Energy Storage,large,39,150.84,5,1,train
+P0591,Aerospace Information and Communications,medium,26,45.61,3,4,train
+P0592,Aerospace Information and Communications,large,39,211.00,5,4,train
+P0593,Aerospace Information and Communications,medium,25,55.47,3,4,test
+P0594,Aerospace Information and Communications,medium,30,76.20,4,6,train
+P0595,Aerospace Information and Communications,medium,25,57.50,2,5,train
+P0596,Aerospace Information and Communications,medium,36,59.48,4,3,train
+P0597,Aerospace Information and Communications,large,37,122.15,4,3,validation
+P0598,Aerospace Information and Communications,large,38,151.53,5,4,train
+P0599,Aerospace Information and Communications,large,45,242.20,5,5,validation
+P0600,Aerospace Information and Communications,medium,27,67.31,4,6,validation
+P0601,Aerospace Information and Communications,small,16,16.95,3,5,validation
+P0602,Aerospace Information and Communications,large,37,186.27,4,4,train
+P0603,Aerospace Information and Communications,large,39,260.00,4,3,train
+P0604,Aerospace Information and Communications,large,35,133.49,3,4,train
+P0605,Aerospace Information and Communications,medium,20,60.35,3,5,validation
+P0606,Aerospace Information and Communications,medium,31,52.81,2,4,train
+P0607,Aerospace Information and Communications,medium,30,76.44,5,5,validation
+P0608,Aerospace Information and Communications,medium,29,56.71,4,3,test
+P0609,Aerospace Information and Communications,medium,30,52.59,4,5,train
+P0610,Aerospace Information and Communications,medium,23,54.83,3,4,train
+P0611,Aerospace Information and Communications,large,37,179.85,5,2,train
+P0612,Aerospace Information and Communications,large,38,132.23,4,5,test
+P0613,Aerospace Information and Communications,medium,31,58.49,3,6,train
+P0614,Aerospace Information and Communications,medium,30,63.95,4,4,train
+P0615,Aerospace Information and Communications,small,21,14.84,3,7,train
+P0616,Aerospace Information and Communications,medium,26,55.98,3,6,train
+P0617,Aerospace Information and Communications,medium,32,65.54,4,6,test
+P0618,Aerospace Information and Communications,medium,27,66.64,5,6,train
+P0619,Aerospace Information and Communications,small,15,17.67,4,6,test
+P0620,Aerospace Information and Communications,medium,35,46.58,3,5,train
+P0621,Aerospace Information and Communications,large,36,243.43,5,4,train
+P0622,Aerospace Information and Communications,medium,27,59.46,3,4,validation
+P0623,Aerospace Information and Communications,medium,31,69.38,5,4,train
+P0624,Aerospace Information and Communications,large,35,159.06,4,5,train
+P0625,Aerospace Information and Communications,medium,38,57.71,4,3,train
+P0626,Aerospace Information and Communications,large,43,156.86,5,2,test
+P0627,Aerospace Information and Communications,large,40,154.86,5,4,train
+P0628,Aerospace Information and Communications,medium,26,64.68,3,3,train
+P0629,Aerospace Information and Communications,medium,27,57.78,3,4,train
+P0630,Aerospace Information and Communications,large,42,148.81,3,3,train
+P0631,Aerospace Information and Communications,medium,36,64.87,4,4,train
+P0632,Aerospace Information and Communications,large,32,151.98,4,3,train
+P0633,Aerospace Information and Communications,medium,32,64.67,5,5,validation
+P0634,Aerospace Information and Communications,large,35,112.36,3,2,train
+P0635,Aerospace Information and Communications,large,37,213.51,5,5,train
+P0636,Aerospace Information and Communications,medium,35,68.93,4,2,train
+P0637,Aerospace Information and Communications,medium,28,61.04,3,4,train
+P0638,Aerospace Information and Communications,medium,29,49.19,2,5,train
+P0639,Aerospace Information and Communications,medium,31,50.26,3,5,train
+P0640,Aerospace Information and Communications,large,36,118.38,4,3,train
+P0641,Aerospace Information and Communications,medium,29,64.00,3,2,train
+P0642,Aerospace Information and Communications,medium,29,60.80,2,2,train
+P0643,Aerospace Information and Communications,medium,23,62.71,4,4,train
+P0644,Aerospace Information and Communications,medium,29,69.79,4,5,test
+P0645,Aerospace Information and Communications,medium,33,54.43,3,4,train
+P0646,Aerospace Information and Communications,small,18,16.93,3,5,train
+P0647,Aerospace Information and Communications,medium,28,66.63,5,4,train
+P0648,Aerospace Information and Communications,medium,30,86.60,5,5,train
+P0649,Aerospace Information and Communications,large,35,183.90,5,2,validation
+P0650,Aerospace Information and Communications,large,35,161.92,5,3,train
+P0651,Aerospace Information and Communications,medium,31,55.29,3,4,train
+P0652,Aerospace Information and Communications,large,38,162.88,4,4,train
+P0653,Aerospace Information and Communications,medium,31,67.46,4,5,test
+P0654,Aerospace Information and Communications,medium,24,51.35,3,5,train
+P0655,Aerospace Information and Communications,medium,29,61.76,3,3,test
+P0656,Aerospace Information and Communications,large,34,151.97,4,4,validation
+P0657,Aerospace Information and Communications,large,39,172.05,5,3,train
+P0658,Aerospace Information and Communications,medium,31,51.14,4,5,train
+P0659,Aerospace Information and Communications,medium,24,67.55,3,6,train
+P0660,Aerospace Information and Communications,large,34,137.37,4,4,train
+P0661,Aerospace Information and Communications,medium,32,58.86,4,5,test
+P0662,Aerospace Information and Communications,medium,26,67.89,3,6,train
+P0663,Aerospace Information and Communications,large,35,178.37,5,3,train
+P0664,Aerospace Information and Communications,large,39,243.08,5,4,test
+P0665,Aerospace Information and Communications,medium,31,52.35,5,2,train
+P0666,Aerospace Information and Communications,small,18,15.03,3,6,test
+P0667,Aerospace Information and Communications,medium,31,63.18,5,2,train
+P0668,Aerospace Information and Communications,large,40,217.28,4,5,train
+P0669,Aerospace Information and Communications,medium,29,52.89,4,4,train
+P0670,Aerospace Information and Communications,large,35,140.89,4,4,test
+P0671,Aerospace Information and Communications,medium,24,70.22,4,4,train
+P0672,Aerospace Information and Communications,medium,30,78.53,4,5,train
+P0673,Aerospace Information and Communications,large,37,210.54,4,5,validation
+P0674,Aerospace Information and Communications,medium,23,47.34,2,6,train
+P0675,Aerospace Information and Communications,medium,32,71.58,4,4,test
+P0676,Aerospace Information and Communications,large,36,223.00,4,5,train
+P0677,Aerospace Information and Communications,small,18,16.95,3,6,train
+P0678,Aerospace Information and Communications,large,40,120.89,4,3,train
+P0679,Aerospace Information and Communications,medium,28,64.56,4,4,train
+P0680,Aerospace Information and Communications,medium,33,57.59,3,5,validation
+P0681,Aerospace Information and Communications,medium,27,68.18,5,4,train
+P0682,Aerospace Information and Communications,large,34,190.15,4,4,train
+P0683,Aerospace Information and Communications,medium,28,42.48,3,5,validation
+P0684,Aerospace Information and Communications,large,39,231.76,5,4,train
+P0685,Aerospace Information and Communications,medium,33,65.04,3,5,validation
+P0686,Aerospace Information and Communications,small,15,15.31,2,6,train
+P0687,Aerospace Information and Communications,medium,35,66.84,4,2,train
+P0688,Aerospace Information and Communications,large,39,143.25,5,3,train
+P0689,Aerospace Information and Communications,medium,23,56.76,2,3,train
+P0690,Aerospace Information and Communications,medium,30,67.25,4,3,train
+P0691,Aerospace Information and Communications,large,36,177.91,5,4,train
+P0692,Aerospace Information and Communications,large,37,136.18,3,3,test
+P0693,Aerospace Information and Communications,medium,21,47.59,3,3,train
+P0694,Aerospace Information and Communications,medium,30,53.73,4,6,train
+P0695,Aerospace Information and Communications,medium,24,43.37,3,6,test
+P0696,Aerospace Information and Communications,large,33,180.52,4,5,train
+P0697,Aerospace Information and Communications,medium,31,49.80,3,5,train
+P0698,Aerospace Information and Communications,large,44,156.21,5,4,validation
+P0699,Aerospace Information and Communications,large,41,205.62,4,2,validation
+P0700,Aerospace Information and Communications,large,39,175.09,5,3,validation
